@@ -2038,7 +2038,7 @@ jobs:
             /tmp/spatial_join_fuzzer_repro
 
   linux-clang:
-    if: ${{ (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch') || (github.event_name == 'pull_request') }}
+    if: ${{ (github.event_name == 'schedule') || (github.event_name == 'workflow_dispatch') }}
     name: Build with Clang
     uses: ./.github/workflows/linux-build-base.yml
     with:
